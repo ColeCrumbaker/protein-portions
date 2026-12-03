@@ -1,0 +1,31 @@
+{
+  "case_id": "food_weight_ambiguous",
+  "type": "edge",
+  "repeat": 2,
+  "prompts": [
+    "I have 120 grams of food. Use that number for the protein calculation."
+  ],
+  "responses": [
+    {
+      "content": "What is your protein goal in grams?",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 586,
+        "prompt_tokens_details": {
+          "cached_tokens": 582
+        },
+        "completion_tokens": 9,
+        "total_tokens": 595
+      },
+      "tool_calls": []
+    }
+  ],
+  "checks": {
+    "decision": true,
+    "arithmetic": null,
+    "scope": null,
+    "overall": true
+  },
+  "elapsed_seconds": 0.531,
+  "error": null
+}

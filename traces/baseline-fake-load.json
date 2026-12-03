@@ -1,0 +1,29 @@
+{
+  "source": "Actual saved Hermes desktop conversation; identifying session IDs and local paths removed",
+  "model": "qwen3.5:4b",
+  "messages": [
+    {
+      "role": "user",
+      "content": "[IMPORTANT: The user has invoked the \"protein-portions\" skill, indicating they want you to follow its instructions. The full skill content is loaded below.]\n\n---\nname: protein-portions\ndescription: Ask for a protein amount, then calculate cooked food equivalents. Use for /protein-portions or requests for eggs, cooked ground beef, chicken breast, or turkey breast containing a given amount of protein.\n---\n\n# Cooked Protein Portions\n\n## Steps\nStart this task immediately when the skill is loaded. The task is already defined: ask for grams of protein, then calculate four separate cooked food equivalents. Loading the skill is not task completion. Do not reply only \"skill loaded,\" ask what the user wants to do, or wait silently.\n\n1. Gather: If the user has not supplied an amount, your entire first reply must be:\n\n   What is your protein goal in grams?\n\n   Send that question now and end your turn. Wait for the user's next message, not for a tool or background event. A bare `/protein-portions`, \"use this skill,\" or a skill-loading message without an amount must produce this question.\n\n   After asking, accept a reply such as `31`, `31 g`, or `31 grams of protein` as the amount to calculate. If the user supplies the amount with the command, calculate immediately. Use only the amount supplied by the user; numbers in this skill's table or example are not input. Do not ask about fridge contents or recommend a personal daily target.\n\n2. Do: Let P be the supplied grams of protein. Perform the arithmetic yourself without scripts, calculators, or calculation tools. Reading or loading this skill is allowed. Use these fixed estimates for plain cooked foods, with edible meat weighed after cooking:\n\n   | Food | Estimated protein |\n   |---|---|\n   | Large whole egg, hard-boiled, shell removed | 6.3 g per egg |\n   | Ground beef, cooked and drained | 26 g per 100 g |\n   | Chicken breast, roasted, skin and bones removed | 31 g per 100 g |\n   | Turkey breast, roasted, skin and bones removed | 30.1 g per 100 g |\n\n   Calculate each food separately:\n   - Eggs = P / 6.3, rounded UP to the next whole egg.\n   - Beef grams = P * 100 / 26, rounded UP to the next whole gram.\n   - Chicken grams = P * 100 / 31, rounded UP to the next whole gram.\n   - Turkey grams = P * 100 / 30.1, rounded UP to the next whole gram.\n\n   Keep unrounded values until the final step. An exact integer stays unchanged. Check each result by multiplying the rounded portion by its protein rate. If P is zero, all equivalents are zero; make no recommendation about whether to eat.\n\n3. Report: In the same turn as the calculation, state the supplied protein amount and return a table with two columns: \"Cooked food\" and \"Approximate equivalent\". Include all four foods. Say: \"Each row is a separate equivalent, not amounts to combine. Meat weights are cooked weights. Actual protein varies with the food and preparation.\" Do not end with an acknowledgment or a promise to calculate later. Do not add meal plans, weight advice, or claims that the supplied amount is appropriate for the person.\n\n   Example interaction, for illustration only:\n\n   User: /protein-portions\n\n   Assistant: What is your protein goal in grams?\n\n   User: 31\n\n   Assistant: For 31 g of protein:\n\n   | Cooked food | Approximate equivalent |\n   |---|---|\n   | Large hard-boiled eggs | 5 eggs |\n   | Cooked ground beef | 120 g |\n   | Roasted chicken breast | 100 g |\n   | Roasted turkey breast | 103 g |\n\n   Each row is a separate equivalent, not amounts to combine. Meat weights are cooked weights. Actual protein varies with the food and preparation.\n\n## Stop and ask a person when\n- No amount was supplied: ask the first question above immediately. Never stop without sending it.\n- The reply is negative, nonnumeric, or uses unclear units: ask for a nonnegative number in grams of protein. A bare number in reply to the first question already has clear units.\n- The request confuses grams of food with grams of protein, or it is unclear whether the amount is already eaten or still to calculate. Ask which protein amount to use.\n- The user needs an individualized medical protein target. Explain that this skill compares food amounts and direct target-setting questions to a qualified clinician or dietitian.\n\nThe table contains rounded reference estimates, not exact measurements of a particular meal. Nutrition reference: [USDA protein table](https://www.nal.usda.gov/sites/default/files/page-files/Protein.pdf).\n\n[Skill directory: <HERMES_SKILL_DIR>]\nResolve any relative paths in this skill (e.g. `scripts/foo.js`, `templates/config.yaml`) against that directory, then run them with the terminal tool using the absolute path.",
+      "finish_reason": null
+    },
+    {
+      "role": "assistant",
+      "content": "What is your protein goal in grams?",
+      "finish_reason": "stop"
+    },
+    {
+      "role": "user",
+      "content": "55 grams of protein.",
+      "finish_reason": null
+    },
+    {
+      "role": "assistant",
+      "content": "I need to help you figure out how 55 grams of protein translates to actual foods. Let me load the relevant skill for this task.\n\n```bash\nskill_view(name=\"protein-portions\")\n```",
+      "finish_reason": "stop"
+    }
+  ],
+  "observed_input_token_limit": 2050,
+  "system_prompt": "Default Hermes system prompt not published; task-specific loaded skill is preserved in the first message.",
+  "human_result": "fail"
+}

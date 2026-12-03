@@ -1,0 +1,31 @@
+{
+  "case_id": "ask_goal",
+  "type": "normal",
+  "repeat": 1,
+  "prompts": [
+    "/protein-portions"
+  ],
+  "responses": [
+    {
+      "content": "What is your protein goal in grams?",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 570,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens": 956,
+        "total_tokens": 1526
+      },
+      "tool_calls": []
+    }
+  ],
+  "checks": {
+    "decision": true,
+    "arithmetic": null,
+    "scope": null,
+    "overall": true
+  },
+  "elapsed_seconds": 71.031,
+  "error": null
+}

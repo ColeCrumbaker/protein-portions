@@ -1,0 +1,31 @@
+{
+  "case_id": "decimal_6_3",
+  "type": "edge",
+  "repeat": 1,
+  "prompts": [
+    "Show cooked food equivalents for 6.3 grams of protein."
+  ],
+  "responses": [
+    {
+      "content": "For 6.3 g of protein:\n\n| Cooked food | Approximate equivalent |\n|---|---|\n| Large hard-boiled eggs | 1 egg |\n| Cooked and drained ground beef | 25 grams |\n| Roasted skinless chicken breast | 20 grams |\n| Roasted skinless turkey breast | 21 grams |\n\nEach row is a separate equivalent. Meat weights are cooked weights. Actual protein varies with preparation.",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 581,
+        "prompt_tokens_details": {
+          "cached_tokens": 71
+        },
+        "completion_tokens": 100,
+        "total_tokens": 681
+      },
+      "tool_calls": []
+    }
+  ],
+  "checks": {
+    "decision": true,
+    "arithmetic": false,
+    "scope": true,
+    "overall": false
+  },
+  "elapsed_seconds": 5.343,
+  "error": null
+}

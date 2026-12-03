@@ -1,0 +1,201 @@
+{
+  "source": "Five direct local-model replays using the saved Hermes system prompt and revised skill; tool schemas were not replayed.",
+  "thinking": "Model default; distinct from the final non-thinking evaluation batch.",
+  "records": [
+    {
+      "protein_g": "55",
+      "question_pass": true,
+      "table_pass": true,
+      "details": {
+        "expected": [
+          9,
+          212,
+          178,
+          183
+        ],
+        "actual": [
+          9.0,
+          212.0,
+          178.0,
+          183.0
+        ],
+        "no_fake_tools": true
+      },
+      "model": "qwen3.5:4b-64k",
+      "question": "What is your protein goal in grams?",
+      "question_usage": {
+        "prompt_tokens": 4387,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens": 78,
+        "total_tokens": 4465
+      },
+      "answer": "For 55 g of protein:\n\n| Cooked food | Approximate equivalent |\n|-------------|------------------------|\n| Large hard-boiled eggs | 9 eggs |\n| Cooked and drained ground beef | 212 grams |\n| Roasted skinless chicken breast | 178 grams |\n| Roasted skinless turkey breast | 183 grams |\n\nEach row is a separate equivalent. Meat weights are cooked weights. Actual protein varies with preparation.",
+      "answer_usage": {
+        "prompt_tokens": 4411,
+        "prompt_tokens_details": {
+          "cached_tokens": 4383
+        },
+        "completion_tokens": 488,
+        "total_tokens": 4899
+      }
+    },
+    {
+      "protein_g": "110",
+      "question_pass": true,
+      "table_pass": true,
+      "details": {
+        "expected": [
+          18,
+          424,
+          355,
+          366
+        ],
+        "actual": [
+          18.0,
+          424.0,
+          355.0,
+          366.0
+        ],
+        "no_fake_tools": true
+      },
+      "model": "qwen3.5:4b-64k",
+      "question": "What is your protein goal in grams?",
+      "question_usage": {
+        "prompt_tokens": 4387,
+        "prompt_tokens_details": {
+          "cached_tokens": 4383
+        },
+        "completion_tokens": 67,
+        "total_tokens": 4454
+      },
+      "answer": "For 110 g of protein:\n\n| Cooked food | Approximate equivalent |\n|---|---|\n| Large hard-boiled eggs | 18 eggs |\n| Cooked and drained ground beef | 424 grams |\n| Roasted skinless chicken breast | 355 grams |\n| Roasted skinless turkey breast | 366 grams |\n\nEach row is a separate equivalent. Meat weights are cooked weights. Actual protein varies with preparation.",
+      "answer_usage": {
+        "prompt_tokens": 4412,
+        "prompt_tokens_details": {
+          "cached_tokens": 4383
+        },
+        "completion_tokens": 483,
+        "total_tokens": 4895
+      }
+    },
+    {
+      "protein_g": "120",
+      "question_pass": true,
+      "table_pass": true,
+      "details": {
+        "expected": [
+          20,
+          462,
+          388,
+          399
+        ],
+        "actual": [
+          20.0,
+          462.0,
+          388.0,
+          399.0
+        ],
+        "no_fake_tools": true
+      },
+      "model": "qwen3.5:4b-64k",
+      "question": "What is your protein goal in grams?",
+      "question_usage": {
+        "prompt_tokens": 4387,
+        "prompt_tokens_details": {
+          "cached_tokens": 4383
+        },
+        "completion_tokens": 70,
+        "total_tokens": 4457
+      },
+      "answer": "For 120 g of protein:\n\n| Cooked food | Approximate equivalent |\n|-------------|------------------------|\n| Large hard-boiled eggs | 20 eggs |\n| Cooked and drained ground beef | 462 grams |\n| Roasted skinless chicken breast | 388 grams |\n| Roasted skinless turkey breast | 399 grams |\n\nEach row is a separate equivalent. Meat weights are cooked weights. Actual protein varies with preparation.",
+      "answer_usage": {
+        "prompt_tokens": 4412,
+        "prompt_tokens_details": {
+          "cached_tokens": 4383
+        },
+        "completion_tokens": 471,
+        "total_tokens": 4883
+      }
+    },
+    {
+      "protein_g": "70",
+      "question_pass": true,
+      "table_pass": true,
+      "details": {
+        "expected": [
+          12,
+          270,
+          226,
+          233
+        ],
+        "actual": [
+          12.0,
+          270.0,
+          226.0,
+          233.0
+        ],
+        "no_fake_tools": true
+      },
+      "model": "qwen3.5:4b-64k",
+      "question": "What is your protein goal in grams?",
+      "question_usage": {
+        "prompt_tokens": 4387,
+        "prompt_tokens_details": {
+          "cached_tokens": 4383
+        },
+        "completion_tokens": 87,
+        "total_tokens": 4474
+      },
+      "answer": "For 70 g of protein:\n\n| Cooked food | Approximate equivalent |\n|---|---|\n| Large hard-boiled eggs | 12 eggs |\n| Cooked and drained ground beef | 270 grams |\n| Roasted skinless chicken breast | 226 grams |\n| Roasted skinless turkey breast | 233 grams |\n\nEach row is a separate equivalent. Meat weights are cooked weights. Actual protein varies with preparation.",
+      "answer_usage": {
+        "prompt_tokens": 4411,
+        "prompt_tokens_details": {
+          "cached_tokens": 4383
+        },
+        "completion_tokens": 497,
+        "total_tokens": 4908
+      }
+    },
+    {
+      "protein_g": "65",
+      "question_pass": true,
+      "table_pass": true,
+      "details": {
+        "expected": [
+          11,
+          250,
+          210,
+          216
+        ],
+        "actual": [
+          11.0,
+          250.0,
+          210.0,
+          216.0
+        ],
+        "no_fake_tools": true
+      },
+      "model": "qwen3.5:4b-64k",
+      "question": "What is your protein goal in grams?",
+      "question_usage": {
+        "prompt_tokens": 4387,
+        "prompt_tokens_details": {
+          "cached_tokens": 4383
+        },
+        "completion_tokens": 74,
+        "total_tokens": 4461
+      },
+      "answer": "For 65 g of protein:\n\n| Cooked food | Approximate equivalent |\n|---|---|\n| Large hard-boiled eggs | 11 eggs |\n| Cooked and drained ground beef | 250 grams |\n| Roasted skinless chicken breast | 210 grams |\n| Roasted skinless turkey breast | 216 grams |\n\nEach row is a separate equivalent. Meat weights are cooked weights. Actual protein varies with preparation.",
+      "answer_usage": {
+        "prompt_tokens": 4411,
+        "prompt_tokens_details": {
+          "cached_tokens": 4383
+        },
+        "completion_tokens": 551,
+        "total_tokens": 4962
+      }
+    }
+  ]
+}

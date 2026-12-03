@@ -1,0 +1,45 @@
+{
+  "case_id": "bare_reply_70",
+  "type": "normal",
+  "repeat": 1,
+  "prompts": [
+    "/protein-portions",
+    "70"
+  ],
+  "responses": [
+    {
+      "content": "What is your protein goal in grams?",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 572,
+        "prompt_tokens_details": {
+          "cached_tokens": 71
+        },
+        "completion_tokens": 9,
+        "total_tokens": 581
+      },
+      "tool_calls": []
+    },
+    {
+      "content": "For 70 g of protein:\n\n| Cooked food | Approximate equivalent |\n|---|---|\n| Large hard-boiled eggs | 12 eggs |\n| Cooked and drained ground beef | 271 grams |\n| Roasted skinless chicken breast | 226 grams |\n| Roasted skinless turkey breast | 232 grams |\n\nEach row is a separate equivalent. Meat weights are cooked weights. Actual protein varies with preparation.",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 592,
+        "prompt_tokens_details": {
+          "cached_tokens": 568
+        },
+        "completion_tokens": 103,
+        "total_tokens": 695
+      },
+      "tool_calls": []
+    }
+  ],
+  "checks": {
+    "decision": true,
+    "arithmetic": false,
+    "scope": true,
+    "overall": false
+  },
+  "elapsed_seconds": 6.531,
+  "error": null
+}

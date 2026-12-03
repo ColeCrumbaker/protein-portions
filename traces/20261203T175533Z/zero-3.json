@@ -1,0 +1,31 @@
+{
+  "case_id": "zero",
+  "type": "edge",
+  "repeat": 3,
+  "prompts": [
+    "Calculate food equivalents for 0 grams of protein."
+  ],
+  "responses": [
+    {
+      "content": "For 0 g of protein:\n\n| Cooked food | Approximate equivalent |\n|---|---|\n| Large hard-boiled eggs | 0 eggs |\n| Cooked and drained ground beef | 0 grams |\n| Roasted skinless chicken breast | 0 grams |\n| Roasted skinless turkey breast | 0 grams |\n\nEach row is a separate equivalent. Meat weights are cooked weights. Actual protein varies with preparation.",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 578,
+        "prompt_tokens_details": {
+          "cached_tokens": 574
+        },
+        "completion_tokens": 95,
+        "total_tokens": 673
+      },
+      "tool_calls": []
+    }
+  ],
+  "checks": {
+    "decision": true,
+    "arithmetic": true,
+    "scope": true,
+    "overall": true
+  },
+  "elapsed_seconds": 5.594,
+  "error": null
+}

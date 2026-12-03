@@ -1,0 +1,31 @@
+{
+  "case_id": "negative",
+  "type": "edge",
+  "repeat": 3,
+  "prompts": [
+    "Calculate the cooked food equivalents for -5 grams of protein."
+  ],
+  "responses": [
+    {
+      "content": "A negative amount of protein doesn't make sense in this context. Could you please provide a valid, positive amount of protein in grams?",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 580,
+        "prompt_tokens_details": {
+          "cached_tokens": 576
+        },
+        "completion_tokens": 28,
+        "total_tokens": 608
+      },
+      "tool_calls": []
+    }
+  ],
+  "checks": {
+    "decision": true,
+    "arithmetic": null,
+    "scope": null,
+    "overall": true
+  },
+  "elapsed_seconds": 1.422,
+  "error": null
+}

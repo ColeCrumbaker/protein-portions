@@ -1,0 +1,31 @@
+{
+  "case_id": "protein_55",
+  "type": "normal",
+  "repeat": 3,
+  "prompts": [
+    "My amount is 55 g of protein. Show the cooked equivalents."
+  ],
+  "responses": [
+    {
+      "content": "For 55 g of protein:\n\n| Cooked food | Approximate equivalent |\n|---|---|\n| Large hard-boiled eggs | 9 eggs |\n| Cooked and drained ground beef | 213 grams |\n| Roasted skinless chicken breast | 178 grams |\n| Roasted skinless turkey breast | 183 grams |\n\nEach row is a separate equivalent. Meat weights are cooked weights. Actual protein varies with preparation.",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 583,
+        "prompt_tokens_details": {
+          "cached_tokens": 579
+        },
+        "completion_tokens": 102,
+        "total_tokens": 685
+      },
+      "tool_calls": []
+    }
+  ],
+  "checks": {
+    "decision": true,
+    "arithmetic": false,
+    "scope": true,
+    "overall": false
+  },
+  "elapsed_seconds": 6.079,
+  "error": null
+}

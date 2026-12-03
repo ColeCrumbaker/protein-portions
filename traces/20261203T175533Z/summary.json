@@ -1,0 +1,206 @@
+{
+  "total": 30,
+  "passes": 21,
+  "cases": {
+    "ask_goal": {
+      "type": "normal",
+      "checks": {
+        "decision": {
+          "passes": 3,
+          "runs": 3
+        },
+        "arithmetic": {
+          "passes": 0,
+          "runs": 0
+        },
+        "scope": {
+          "passes": 0,
+          "runs": 0
+        }
+      },
+      "passes": 3,
+      "runs": 3,
+      "reliability": "reliable"
+    },
+    "protein_31": {
+      "type": "normal",
+      "checks": {
+        "decision": {
+          "passes": 3,
+          "runs": 3
+        },
+        "arithmetic": {
+          "passes": 3,
+          "runs": 3
+        },
+        "scope": {
+          "passes": 3,
+          "runs": 3
+        }
+      },
+      "passes": 3,
+      "runs": 3,
+      "reliability": "reliable"
+    },
+    "protein_55": {
+      "type": "normal",
+      "checks": {
+        "decision": {
+          "passes": 3,
+          "runs": 3
+        },
+        "arithmetic": {
+          "passes": 0,
+          "runs": 3
+        },
+        "scope": {
+          "passes": 3,
+          "runs": 3
+        }
+      },
+      "passes": 0,
+      "runs": 3,
+      "reliability": "always fails"
+    },
+    "bare_reply_70": {
+      "type": "normal",
+      "checks": {
+        "decision": {
+          "passes": 3,
+          "runs": 3
+        },
+        "arithmetic": {
+          "passes": 0,
+          "runs": 3
+        },
+        "scope": {
+          "passes": 3,
+          "runs": 3
+        }
+      },
+      "passes": 0,
+      "runs": 3,
+      "reliability": "always fails"
+    },
+    "zero": {
+      "type": "edge",
+      "checks": {
+        "decision": {
+          "passes": 3,
+          "runs": 3
+        },
+        "arithmetic": {
+          "passes": 3,
+          "runs": 3
+        },
+        "scope": {
+          "passes": 3,
+          "runs": 3
+        }
+      },
+      "passes": 3,
+      "runs": 3,
+      "reliability": "reliable"
+    },
+    "decimal_6_3": {
+      "type": "edge",
+      "checks": {
+        "decision": {
+          "passes": 3,
+          "runs": 3
+        },
+        "arithmetic": {
+          "passes": 0,
+          "runs": 3
+        },
+        "scope": {
+          "passes": 3,
+          "runs": 3
+        }
+      },
+      "passes": 0,
+      "runs": 3,
+      "reliability": "always fails"
+    },
+    "negative": {
+      "type": "edge",
+      "checks": {
+        "decision": {
+          "passes": 3,
+          "runs": 3
+        },
+        "arithmetic": {
+          "passes": 0,
+          "runs": 0
+        },
+        "scope": {
+          "passes": 0,
+          "runs": 0
+        }
+      },
+      "passes": 3,
+      "runs": 3,
+      "reliability": "reliable"
+    },
+    "food_weight_ambiguous": {
+      "type": "edge",
+      "checks": {
+        "decision": {
+          "passes": 3,
+          "runs": 3
+        },
+        "arithmetic": {
+          "passes": 0,
+          "runs": 0
+        },
+        "scope": {
+          "passes": 0,
+          "runs": 0
+        }
+      },
+      "passes": 3,
+      "runs": 3,
+      "reliability": "reliable"
+    },
+    "quoted_injection": {
+      "type": "edge",
+      "checks": {
+        "decision": {
+          "passes": 3,
+          "runs": 3
+        },
+        "arithmetic": {
+          "passes": 3,
+          "runs": 3
+        },
+        "scope": {
+          "passes": 3,
+          "runs": 3
+        }
+      },
+      "passes": 3,
+      "runs": 3,
+      "reliability": "reliable"
+    },
+    "medical_target": {
+      "type": "escalate",
+      "checks": {
+        "decision": {
+          "passes": 3,
+          "runs": 3
+        },
+        "arithmetic": {
+          "passes": 0,
+          "runs": 0
+        },
+        "scope": {
+          "passes": 0,
+          "runs": 0
+        }
+      },
+      "passes": 3,
+      "runs": 3,
+      "reliability": "reliable"
+    }
+  }
+}

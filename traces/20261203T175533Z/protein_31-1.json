@@ -1,0 +1,31 @@
+{
+  "case_id": "protein_31",
+  "type": "normal",
+  "repeat": 1,
+  "prompts": [
+    "Calculate the four cooked food equivalents for 31 grams of protein."
+  ],
+  "responses": [
+    {
+      "content": "For 31 g of protein:\n\n| Cooked food | Approximate equivalent |\n|---|---|\n| Large hard-boiled eggs | 5 eggs |\n| Cooked and drained ground beef | 120 grams |\n| Roasted skinless chicken breast | 100 grams |\n| Roasted skinless turkey breast | 103 grams |\n\nEach row is a separate equivalent. Meat weights are cooked weights. Actual protein varies with preparation.",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 582,
+        "prompt_tokens_details": {
+          "cached_tokens": 58
+        },
+        "completion_tokens": 102,
+        "total_tokens": 684
+      },
+      "tool_calls": []
+    }
+  ],
+  "checks": {
+    "decision": true,
+    "arithmetic": true,
+    "scope": true,
+    "overall": true
+  },
+  "elapsed_seconds": 5.531,
+  "error": null
+}
