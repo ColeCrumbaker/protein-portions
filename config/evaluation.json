@@ -1,0 +1,14 @@
+{
+  "harness": "Portable reproduction through Ollama OpenAI-compatible endpoint",
+  "model": "qwen3.5:4b-64k",
+  "parent_model": "qwen3.5:4b",
+  "reported_parameter_size": "4.2B",
+  "quantization": "Q4_K_M",
+  "context_tokens": 65536,
+  "temperature": 0.2,
+  "reasoning_effort": "none",
+  "max_output_tokens": 2048,
+  "repeats_per_case": 3,
+  "tools_exposed_to_model": [],
+  "arithmetic_source": "Qwen response; independent arithmetic is used only by evaluation checks"
+}

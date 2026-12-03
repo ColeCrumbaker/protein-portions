@@ -1,0 +1,16 @@
+{
+  "model": "qwen3.5:4b-64k",
+  "details": {
+    "parent_model": "qwen3.5:4b",
+    "format": "gguf",
+    "family": "qwen35",
+    "families": [
+      "qwen35"
+    ],
+    "parameter_size": "4.2B",
+    "quantization_level": "Q4_K_M",
+    "runner": "llamacpp"
+  },
+  "parameters": "num_ctx                        65536\npresence_penalty               1.5\ntemperature                    0.2\ntop_k                          20\ntop_p                          0.95",
+  "context_training_max": 262144
+}

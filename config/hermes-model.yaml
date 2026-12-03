@@ -1,0 +1,9 @@
+# Sanitized model settings exported from the working Hermes installation.
+# ollama-launch is a named local provider on the source machine.
+# The README launch command uses provider custom for portable reproduction.
+model:
+  base_url: http://127.0.0.1:11434/v1
+  default: qwen3.5:4b-64k
+  provider: ollama-launch
+  context_length: 65536
+  ollama_num_ctx: 65536
