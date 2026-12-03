@@ -1,0 +1,22 @@
+# Credentials and local machine state
+.env
+.env.*
+*.env
+*.key
+*.pem
+auth.json
+config.local.*
+*.db
+*.db-*
+# Model weights and environments
+*.gguf
+*.safetensors
+*.bin
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+# Peer data stays local until reviewed for publication
+traces/peer-private/
