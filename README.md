@@ -48,8 +48,6 @@ The instructions define an immediate opening question, interpretation of the nex
 | `eval/run.py` | Sends synthetic cases to local Ollama and saves traces | Custom evaluation harness | autonomous | Operates within a user-started local evaluation batch |
 | `eval/checks.py` | Independently checks decisions, arithmetic, and scope | Custom evaluation code | autonomous | Scores recorded responses without modifying them |
 
-Arithmetic deliberately remains in Qwen; no exact-calculation tool is exposed at runtime. Independent calculation occurs only in the evaluator. This preserves the requested model-only arithmetic design, but does not demonstrate the specification's exact-calculation-tool workflow. The installer is a setup tool, not a calculator.
-
 ## 5. Evaluation
 
 **How I ran the cases:** [eval/run.py](eval/run.py) reproduces the skill in a small Python harness through Ollama's OpenAI-compatible endpoint. It uses `qwen3.5:4b-64k`, temperature 0.2, `reasoning_effort: none`, and up to 2,048 output tokens. Each case runs three times with fresh history. The bare-number case contains two model turns. The harness exposes no tools and never supplies expected answers to Qwen. This is a skill reproduction, not an end-to-end Hermes test. Codex assisted with implementation and execution.
