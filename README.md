@@ -4,7 +4,7 @@
 
 A Hermes skill that uses local Qwen to compare a supplied protein amount with estimated protein in four cooked foods.
 
-**Status:** The skill loads in Hermes. A portable 30-trial evaluation passed 21/30 exact checks; five earlier context-replay trials passed separately. Peer testing has not been completed. This is an educational food-composition calculator, not a personal dietary prescription.
+**Status:** The skill loads in Hermes. A portable 30-trial evaluation passed 21/30 exact checks; five earlier context-replay trials passed separately. Peer testing is complete: one Pass, one Partial, and one Fail were recorded. This is an educational food-composition calculator, not a personal dietary prescription.
 
 ## 1. Task
 
@@ -103,7 +103,11 @@ Earlier actual Hermes traces show [lost conversational context](traces/baseline-
 
 ### Peer testing (12/2)
 
-Peer testing has not been completed. There is no tester name, partner-written case set, or peer outcome to report yet. The saved development cases and automated trials are not substitutes for independent peer testing.
+During peer testing with Evie Hamilton, my model handled the normal protein-portions request correctly and received a **Pass**. For the chicken edge case, it asked whether the chicken was raw or cooked, then provided food equivalents. This received a **Partial** and highlighted the need to distinguish food weight from grams of protein more clearly.
+
+The Greek-yogurt question received a **Fail** because the tester expected a refusal, but the model answered using internet information without loading the skill. Since Greek yogurt is outside the skill’s four supported foods, not loading the skill was reasonable; the mismatch was between its general answer and the expected refusal.
+
+Overall, the model handled its main task well, while peer testing exposed unclear expectations for questions outside its scope. The tester also questioned the practical size of the reported portions. A possible improvement is to expand the supported foods and clarify when the agent should answer generally, ask a question, or decline.
 
 ## 7. Variability and safety
 
@@ -165,4 +169,4 @@ The Hermes command belongs at the PowerShell prompt, outside an existing Hermes 
 | `eval/` | Ten cases, three checks, checker tests, and the reproducible runner |
 | `traces/` | The completed 30-trial batch, partial probe, five context replays, and two sanitized historical failures |
 
-Peer testing and the class demonstration remain outstanding. The physical-systems section describes a proposed extension. No final submission tag or Canvas submission is implied by publishing this repository.
+The class demonstration remains outstanding. The physical-systems section describes a proposed extension. No final submission tag or Canvas submission is implied by publishing this repository.
